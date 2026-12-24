@@ -1,0 +1,51 @@
+{
+ "font": "inter",
+ "theme": "blue",
+ "mode": "light",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Introducing",
+   "title": "Your Name",
+   "subtitle": "Your role."
+  },
+  {
+   "type": "cards",
+   "title": "Education",
+   "rows": [
+    [
+     {
+      "title": "First item",
+      "body": "Institution",
+      "metric": "90%"
+     },
+     {
+      "title": "Second item",
+      "body": "Institution",
+      "metric": "85%"
+     }
+    ],
+    [
+     {
+      "title": "Current degree",
+      "title_accent": "(In Progress)",
+      "body": "University, City"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Thank You",
+   "rows": [
+    [
+     {
+      "title": "Explore more.",
+      "body": "example.com",
+      "aside": "Any questions?"
+     }
+    ]
+   ]
+  }
+ ]
+}
